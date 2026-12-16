@@ -1,0 +1,253 @@
+16:14:58.866 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:14:59.076 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:14:59.478 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:14:59.481 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:15:02.798 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:15:02.848 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:19:26.818 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:19:26.975 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:19:27.358 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:19:27.360 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:19:28.594 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:20:36.494 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:20:36.670 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:20:37.012 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:20:37.015 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:20:40.370 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:20:40.424 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:27:47.480 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:27:47.649 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:27:48.077 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:27:48.080 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:27:51.326 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:29:46.883 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:29:47.049 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:29:47.414 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:29:47.417 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:29:50.601 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:31:24.574 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:31:24.762 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:31:25.251 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:31:25.255 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:31:29.024 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:40:08.825 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:40:08.924 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:40:09.227 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:40:09.229 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:40:12.090 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:40:12.118 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+16:40:12.119 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs...
+16:43:20.279 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:43:20.366 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:43:20.612 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:43:20.615 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:43:23.367 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:43:23.396 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:45:39.773 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:45:39.868 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:45:40.130 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:45:40.132 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:45:42.946 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:45:42.976 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+19:33:42.899 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+19:33:43.085 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+19:33:43.482 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+19:33:43.486 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+19:33:46.777 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+19:33:46.840 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+19:53:40.949 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+19:53:41.103 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+19:53:41.506 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+19:53:41.510 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+19:53:44.787 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+19:53:44.831 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+19:58:24.097 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+19:58:24.262 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+19:58:24.665 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+19:58:24.668 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+19:58:27.991 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+19:58:28.046 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+19:58:30.213 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+19:58:30.349 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+19:58:30.735 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+19:58:30.735 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+19:58:34.079 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+19:58:34.119 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+19:58:40.974 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+19:58:41.090 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+19:58:41.460 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+19:58:41.461 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+19:58:44.202 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+19:58:44.238 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+20:04:40.045 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+20:04:40.045 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+20:04:40.269 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+20:04:40.288 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+20:04:40.815 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+20:04:40.817 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+20:04:40.890 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+20:04:40.891 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+20:04:45.467 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+20:04:45.510 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+20:04:45.870 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+20:04:45.913 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+20:04:47.694 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+20:04:47.811 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+20:04:48.168 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+20:04:48.169 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+20:04:50.939 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+20:04:50.967 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+10:58:13.331 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+10:58:13.521 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+10:58:13.938 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+10:58:13.944 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+10:58:17.209 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+10:58:17.261 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+12:23:12.186 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:23:12.560 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:23:12.991 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:24:47.805 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:24:48.146 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:24:48.469 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:27:15.885 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:27:16.302 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:27:16.646 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:30:32.303 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:30:32.717 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:30:33.073 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:33:11.738 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:33:12.098 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:33:12.511 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:33:12.546 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+12:33:53.470 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:33:53.763 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:33:53.994 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:33:54.198 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+12:38:23.328 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:38:23.744 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:38:24.215 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:38:24.264 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+12:42:10.284 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+12:42:10.654 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+12:42:11.062 [main] INFO  testCases.TC002_LoginTest - Validating header message
+12:42:11.097 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+18:16:21.059 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+18:16:22.192 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+18:16:23.018 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+18:16:23.506 [main] INFO  testCases.TC002_LoginTest - Validating header message
+18:16:23.566 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+18:16:23.621 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+18:16:24.060 [main] INFO  testCases.TC002_LoginTest - Validating header message
+18:16:24.573 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+12:07:21.835 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:07:23.236 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:07:23.240 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:07:33.887 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:07:33.894 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:07:44.788 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:07:44.796 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:07:55.748 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:07:55.752 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:08:06.620 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:19:54.351 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:19:55.865 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:19:55.873 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:20:06.714 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:20:17.647 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+12:20:17.651 [main] INFO  testCases.TC003_LoginDDT - ***** TC_003 LoginDDT ******
+12:20:28.598 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC_003_LoginDDT *****
+21:11:33.584 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+21:11:33.725 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:11:34.058 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:11:34.062 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+21:11:36.879 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+21:11:36.900 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+21:11:39.140 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+21:11:39.459 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+21:11:39.808 [main] INFO  testCases.TC002_LoginTest - Validating header message
+21:11:39.865 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+21:13:10.624 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+21:13:10.732 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:13:11.005 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:13:11.008 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+21:13:13.791 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+21:13:13.816 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+21:13:15.536 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+21:13:15.817 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+21:13:16.021 [main] INFO  testCases.TC002_LoginTest - Validating header message
+21:13:16.281 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+21:29:20.355 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+21:29:20.444 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+21:29:20.694 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+21:29:20.697 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+21:29:23.467 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+21:29:23.489 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+21:29:25.441 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+21:29:25.702 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+21:29:25.896 [main] INFO  testCases.TC002_LoginTest - Validating header message
+21:29:26.183 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+15:52:22.988 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+15:52:23.165 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+15:54:08.626 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+15:54:08.636 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:50:33.221 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:50:33.427 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:50:34.612 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:50:34.616 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:50:38.306 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:50:38.346 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:50:41.366 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+16:50:42.212 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+16:50:43.193 [main] INFO  testCases.TC002_LoginTest - Validating header message
+16:50:43.245 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+16:56:30.227 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:56:30.438 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:56:31.113 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:56:31.119 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:56:34.812 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:56:34.849 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:56:37.997 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+16:56:38.605 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+16:56:39.337 [main] INFO  testCases.TC002_LoginTest - Validating header message
+16:54:05.406 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+16:54:05.570 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:54:06.413 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+16:54:06.417 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+16:54:10.123 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+16:54:10.172 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+16:54:12.779 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+16:54:13.472 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+16:54:13.777 [main] INFO  testCases.TC002_LoginTest - Validating header message
+16:54:14.366 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+17:08:08.123 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+17:08:08.298 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+17:08:08.735 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+17:08:08.740 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+17:08:12.008 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+17:08:12.062 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+17:08:14.369 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+17:08:14.910 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+17:08:15.519 [main] INFO  testCases.TC002_LoginTest - Validating header message
+17:08:15.563 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+17:09:27.991 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+17:09:28.114 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+17:09:28.471 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+17:09:28.475 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+17:09:31.282 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+17:09:31.321 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+17:09:33.231 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+17:09:33.626 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+17:09:33.847 [main] INFO  testCases.TC002_LoginTest - Validating header message
+17:09:34.132 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+17:28:02.573 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+17:28:02.788 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+17:28:03.349 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+17:28:03.352 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details....
+17:28:06.508 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message...
+17:28:06.554 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC_0001 AccountRegistrationTest *****
+17:28:10.669 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
+17:28:11.135 [main] INFO  testCases.TC002_LoginTest - Providing details as email, password and click login button
+17:28:11.751 [main] INFO  testCases.TC002_LoginTest - Validating header message
+17:28:11.799 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002 LoginTest
+20:14:41.766 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** TC001_AccountRegistrationTest
+20:14:41.873 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002 LoginTest *****
